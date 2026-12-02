@@ -300,7 +300,7 @@ function OpeningList({
 				{applications?.map((application) => (
 					<a
 						className="underline-offset-4 hover:underline"
-						href={`https://cedtintern.cp.eng.chula.ac.th/opening/${application.openingId}/session/5`}
+						href={`https://cedtintern.cp.eng.chula.ac.th/opening/${application.openingId}/session/9`}
 						target="_blank"
 						key={application.openingId}
 					>
